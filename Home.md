@@ -1,1 +1,1 @@
-![](https://br.pinterest.com/pin/2040762321707669/)Welcome to the MDesk01 wiki!
+![](https://www.artstation.com/artwork/zAara6?epik=dj0yJnU9cE1BRUs1MkhzMEVwUi1hX2k2cDhLTFo3dTViU1FNajkmcD0wJm49TGJ0bzhkS3BCWGFGY3JCX2pQVGR0QSZ0PUFBQUFBR0FXc3d3)
